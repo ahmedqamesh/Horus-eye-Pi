@@ -1,12 +1,40 @@
-# Horus-eye-Pi
+# About the Project
 
 A compact, Raspberry Pi powered system for real-time object recognition with live overlays.
+
+## Project Structure
+
+```
+Horus-eye-Pi/
+│
+├── Horus-eye-Pi/                   # Core code
+│   ├── __init__.py
+│   └── test_led.py         # Placeholder for functions (students implement)
+│
+├── tests/                      # Unit tests
+│   ├── __init__.py
+│   └── test_led_t/
+│       ├── __init__.py
+│       └── test_test_led.py # unit tests for school_study
+│
+├── run_test.sh          # Script to run all tests
+├── setup.py
+└── README.md
+```
 
 ## Quick Start
 Prerequisites: Raspberry Pi 4 (4–8 GB), camera (CSI or USB), Raspberry Pi OS.
 - Clone the repo and install dependencies.
 - Download a small TensorFlow Lite model and labels.
+- Activate the ENV
+```
+source /home/aq/installations/python_envs/pi_env/bin/activate
+```
 - Run the app: `python3 main.py`
+### To run the web server
+```
+flask --app flask_server_app.py --debug run
+```
 
 ## What it does
 - Real-time object detection (5–15 FPS on a Pi 4)

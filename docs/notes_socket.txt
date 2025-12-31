@@ -1,0 +1,22 @@
+# About the Project
+## Socket connection
+The Socket Library's main function is to enable communication between devices over a network. 
+Two files are made for socket connections, Key aspects include:
+- Establishing Connections between a client and a server.
+- Data Transmission by  sending and receiving of messages in various formats.
+- Protocol Handling: Programmers must manage the details of the communication protocol.
+
+## Protocol-Specific Libraries
+These libraries simplify the process by handling protocol details, allowing programmers to focus on key information without worrying about the underlying message structure.
+
+
+
+
+## Using VNC 
+```
+# Start an instance of VNC Server in Virtual Mode on the Rasperry Pi 
+vncserver-x11
+
+# Run RelVNC viewer on your machine
+./VNC-Viewer-7.15.1-Linux-x64
+```
